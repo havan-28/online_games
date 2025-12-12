@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Handmade Games & Crochet Store</title>
+  <!-- Link to external stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Site header / navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">Crochet & Artisanal Games</a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="actions">
+        <input id="search" class="search" type="search" placeholder="Search games, toys, art..." aria-label="Search products">
+        <button id="cartBtn" class="cart-btn" aria-label="Open cart">Cart (<span id="cartCount">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero / banner -->
+  <section class="hero">
+    <div class="container">
+      <h1>Handmade Games & Crochet — Crafted with ❤️</h1>
+      <p>Discover unique artisanal board games, plush dice, crochet play-mates and DIY kits.</p>
+    </div>
+  </section>
+
+  <!-- Filters -->
+  <section class="filters container" aria-label="Product filters">
+    <label for="category">Category</label>
+    <select id="category">
+      <option value="all">All</option>
+      <option value="crochet">Crochet</option>
+      <option value="board">Board Games</option>
+      <option value="kits">DIY Kits</option>
+    </select>
+
+    <label for="sort">Sort by</label>
+    <select id="sort">
+      <option value="popular">Most popular</option>
+      <option value="price-asc">Price: Low to High</option>
+      <option value="price-desc">Price: High to Low</option>
+    </select>
+  </section>
+
+  <!-- Product grid -->
+  <main class="container" id="products">
+    <section class="product-grid" id="productGrid" aria-live="polite">
+      <!-- Product cards will be rendered here by JavaScript -->
+      <!-- Example card structure (rendered by JS):
+        <article class="product-card" data-id="1" data-price="29.99">
+          <img src="images/sample.jpg" alt="Handmade crochet dice set">
+          <h3 class="product-title">Crochet Dice Set</h3>
+          <p class="product-price">₹29.99</p>
+          <button class="add-btn">Add to cart</button>
+        </article>
+      -->
+    </section>
+  </main>
+
+  <!-- Cart modal (hidden by default) -->
+  <div id="cartModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closeCart" class="close-btn" aria-label="Close cart">×</button>
+      <h2>Your Cart</h2>
+      <div id="cartItems"></div>
+      <div class="cart-actions">
+        <strong>Total: <span id="cartTotal">₹0.00</span></strong>
+        <button id="checkoutBtn" class="primary">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- About / Footer -->
+  <section id="about" class="container about">
+    <h2>About Our Craft</h2>
+    <p>We partner with local artisans to bring one-of-a-kind handmade games and crochet companions to your home.</p>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Crochet & Artisanal Games — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript, deferred for performance -->
+  <script src="app.js" defer></script>
+</body>
+</html>
